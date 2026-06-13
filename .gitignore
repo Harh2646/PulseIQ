@@ -1,0 +1,25 @@
+# Large data files — download from UCI or Kaggle directly
+data/online_retail.csv
+data/Online Retail.xlsx
+data/*.csv
+!data/online_retail_sample.csv
+!data/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Power BI
+*.pbix.bak
+
+docs/INTERVIEW_PREP.md
